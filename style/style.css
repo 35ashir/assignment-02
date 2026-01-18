@@ -38,7 +38,6 @@ nav > h3 {
   color: white;
   text-align: center;
   justify-content: center;
-  /* border: 2px solid red; */
   align-items: center;
 }
 
@@ -46,7 +45,6 @@ nav > h3 {
   text-align: center;
   justify-content: center;
   justify-items: center;
-  /* border: 2px solid skyblue; */
   display: flex;
 }
 
@@ -60,15 +58,19 @@ nav > h3 {
   border: none;
 }
 
-
-
-
+.mobile{
+    display: none;
+}
 
 /* responsibe for mobile */
 
-media screen and (max-width: 576px){
-    .btn-1{
-        display: hidden;
+@media screen and (max-width:576px) {
+    .item{
+        display: none;
+    }
+
+    .mobile{
+        display: block;
+        color: white;
     }
 }
-
