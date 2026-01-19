@@ -2,7 +2,7 @@
   margin: 0 auto;
   padding: 0;
   box-sizing: border-box;
-  max-width: 1400px;
+  /* max-width: 1400px; */
 }
 .inter-font {
   font-family: "Inter", sans-serif;
@@ -58,19 +58,104 @@ nav > h3 {
   border: none;
 }
 
-.mobile{
-    display: none;
+.mobile {
+  display: none;
 }
+
+/* banner section start */
+
+.banner {
+  background-image: url(../assets/hero-bg.png);
+  color: white;
+  /* display: flex; */
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  padding-top: 100px;
+  padding-left: 180px;
+  display: flex;
+  /* margin-left: 650px; */
+}
+
+.micro {
+  position: relative;
+  top: 70px;
+  right: 230px;
+  width: 50%;
+  height: 90%;
+}
+
+.badge {
+  align-items: center;
+  justify-items: center;
+  position: relative;
+}
+
+.tag {
+  position: relative;
+  left: 880px;
+  top: 150px;
+  padding: 8px 16px;
+  /* border: 2px solid red; */
+  border-radius: 1000px;
+  background-color: #00ff88;
+  color: black;
+}
+
+.badge > h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.badge > p {
+  font-size: 1rem;
+}
+
+.button-1 {
+  align-items: center;
+  justify-items: center;
+  margin-left: 650px;
+}
+
+.button-2 {
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #f7e93f, #fb09b4, #9100f8);
+  /* -webkit-background-clip: text; */
+  /* -webkit-text-fill-color: transparent; */
+  /* background-clip: text; */
+  /* border: 2px solid red; */
+  border-radius: 1000px;
+  gap: 50px;
+  margin-right: 20px;
+}
+
+.button-3{
+  border: 2px solid white;
+  padding: 12px 20px;
+  border-radius: 1000px;
+}
+
+
 
 /* responsibe for mobile */
 
-@media screen and (max-width:576px) {
-    .item{
-        display: none;
-    }
+@media screen and (max-width: 576px) {
+  .item {
+    display: none;
+  }
 
-    .mobile{
-        display: block;
-        color: white;
-    }
+  .mobile {
+    display: block;
+    color: white;
+  }
+  .logo {
+  padding-top: 10px;
+  padding-left: 10px;
+  display: flex;
+  width: 50%;
 }
+  }
+
+
